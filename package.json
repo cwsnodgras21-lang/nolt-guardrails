@@ -1,0 +1,49 @@
+{
+  "name": "nolt-guardrails",
+  "version": "0.1.0",
+  "description": "Install lightweight AI coding-agent guardrails into a project",
+  "license": "MIT",
+  "author": "nolturn-io",
+  "bin": {
+    "nolt-guardrails": "./bin/nolt-guardrails.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "PROMPTS.md",
+    "docs/PROJECT_CONTEXT.md",
+    "docs/ARCHITECTURE.md",
+    "docs/RULES.md",
+    "docs/adr/DECISIONS.md",
+    "docs/adr/0000-template.md",
+    ".cursor/rules/project.mdc",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/ISSUE_TEMPLATE/change_request.md",
+    ".github/copilot-instructions.md",
+    ".windsurf/rules/project.md",
+    ".devin/rules/project.md",
+    ".aider.conf.yml",
+    ".amazonq/rules/project.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cwsnodgras21-lang/nolt-guardrails.git"
+  },
+  "keywords": [
+    "ai",
+    "coding-agent",
+    "guardrails",
+    "cursor",
+    "claude",
+    "agents.md"
+  ]
+}

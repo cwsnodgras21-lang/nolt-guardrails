@@ -1,15 +1,20 @@
 # Architecture
 
+**Project:** {{PROJECT_NAME}}
 **Status:** initial — update this whenever the real structure changes, before considering that work done.
-**Last reviewed:** [date]
+**Last reviewed:** {{REVIEW_DATE}}
 
 This describes the system **as it actually exists** — current state, not target state. If you're planning a change that isn't built yet, that belongs in an issue or an ADR, not here. An agent that trusts this file should never be surprised by what it finds in the code; if it would be, this file is stale, and that's worth fixing on its own before anything else.
+
+If a line is still wrapped in double braces, the installer left it blank. Replace it, and replace any `[Replace this line.]`.
 
 ---
 
 ## Overview
 
-One paragraph: what kind of system this is, the primary language/stack, and how it runs (locally, deployed, a script, a library — whatever applies). [Replace this line.]
+One paragraph: what kind of system this is, the primary language/stack, and how it runs (locally, deployed, a script, a library — whatever applies).
+
+{{STACK}}
 
 ## Structure
 

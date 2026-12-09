@@ -1,6 +1,6 @@
 # Project Rules — Guardrails for AI-Assisted Development
 
-This is the standing set of guardrails for how an AI agent — and you — should reason about adding anything to this project. `AGENTS.md`, `CLAUDE.md`, and `.cursor/rules/project.mdc` all point here rather than restating it: one definition, read from one place, applied every time instead of remembered inconsistently.
+This is the standing set of guardrails for how an AI agent — and you — should reason about adding anything to this project. `AGENTS.md` points here, and the per-tool pointer files point at `AGENTS.md`, rather than each tool keeping its own copy: one definition, read from one place, applied every time instead of remembered inconsistently.
 
 ## Core principle and Reductive Change
 
